@@ -2,6 +2,7 @@
 
 - Task Link: https://gist.github.com/jianyicheng/d538e8d80ff8410d49f133dbe496b6ed
 - Need to generate a CPP code from the Dafny code which is then modified to compile using Vitis HLS to generate its equivalent verilog code
+- Slides: https://docs.google.com/presentation/d/1L8Aw9KFy5DTcm9rjcZz5nJ3x-jABsIUPGL0WkqtFrVA/edit?usp=sharing
 
 ## Structure
 - `dafny_code/` : Dafny source code provided in the task
