@@ -5,7 +5,7 @@ using namespace std::literals;
 namespace _module  {
 
   const uint32 N = 4;
-  uint32 __default::Maximum(uint32 values[N])
+  uint32 Maximum(uint32 values[N])
   {
     uint32 max = 0;
     max = values[0];
@@ -24,7 +24,7 @@ namespace _module  {
     uint32 _0_x;
     uint32 _out0;
     uint32 values[] = {1, 2, 3, 4};
-    _out0 = _module::__default::Maximum(values);
+    _out0 = Maximum(values);
     _0_x = _out0;
     dafny_print(_0_x);
     dafny_print(DafnySequenceFromString("\n"s));

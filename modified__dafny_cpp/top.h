@@ -11,7 +11,7 @@ namespace _module  {
     public:
 // Default constructor
     __default() {}
-    static uint32 Maximum(uint32 values[]);
+    // static uint32 Maximum(uint32 values[]);
 static void Main(DafnySequence<DafnySequence<char>> __noArgsParameter __attribute__((unused)));
 };
 }// end of namespace _module  class declarations
