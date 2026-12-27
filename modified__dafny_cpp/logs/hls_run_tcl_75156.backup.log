@@ -1,0 +1,33 @@
+  **** HLS Build v2025.2 6295257
+Sourcing Tcl script '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/run_hls.tcl'
+INFO: [HLS 200-1510] Running: open_project -reset maximum 
+WARNING: [HLS 200-2182] The 'maximum' project will not automatically appear within Vitis IDE workspaces and is meant only for TCL batch use.  Please use open_component instead of open_project/open_solution to generate Vitis IDE compatible component files and directory structure.
+Resolution: For help on HLS 200-2182 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-2182.html
+INFO: [HLS 200-10] Creating and opening solution '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum'.
+INFO: [HLS 200-1510] Running: set_top Maximum 
+INFO: [HLS 200-1510] Running: add_files top.cpp 
+INFO: [HLS 200-10] Adding design file 'top.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution -reset solution -flow_target vivado 
+INFO: [HLS 200-10] Creating and opening solution '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution'.
+INFO: [HLS 200-10] Cleaning up the solution database.
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1510] Running: set_part xc7z020clg400-1 
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1510] Running: create_clock -period 10 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0.42 seconds. CPU system time: 0.12 seconds. Elapsed time: 0.61 seconds; current allocated memory: 457.551 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file 'top.cpp' ... 
+ERROR: [HLS 207-3147] cannot use 'try' with exceptions disabled (top.cpp:39:3)
+INFO: [HLS 200-2161] Finished Command csynth_design Elapsed time: 00:00:01; Allocated memory: 1.031 MB.
+syntax check failed.
+    while executing
+"source /home/srijeet/edinburgh_tasks/modified__dafny_cpp/run_hls.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel \#0 [list source $tclfile] "
+
+INFO: [HLS 200-112] Total CPU user time: 3.11 seconds. Total CPU system time: 1.13 seconds. Total elapsed time: 4.63 seconds; peak allocated memory: 458.582 MB.
+INFO: [vitis-run 60-1662] Stopping dispatch session having empty uuid.

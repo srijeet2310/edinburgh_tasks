@@ -1,0 +1,280 @@
+---
+MainSourceFile:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+Diagnostics:
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_222_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      222
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1542265
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_222_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_229_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      229
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1542417
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_229_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_333_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      333
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1544904
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_333_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_386_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      386
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1546304
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_386_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_419_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      419
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1546972
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_419_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_445_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      445
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1547550
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_445_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_473_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      473
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1548179
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_473_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_483_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      483
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1548425
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_483_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_494_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      494
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1548697
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_494_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_532_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      532
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1549423
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_532_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_566_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      566
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1550075
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_566_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_576_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      576
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1550321
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_576_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_614_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      614
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1551148
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_614_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_624_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      624
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1551360
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_624_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_680_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      680
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1552491
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_680_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_691_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      691
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1552812
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_691_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_705_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      705
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1553154
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_705_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_713_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      713
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1553323
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_713_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_723_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      723
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1553547
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_723_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_750_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      750
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1554201
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_750_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_760_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      760
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1554474
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_760_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_770_1:  '
+      FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/DafnyRuntime.h'
+      FileOffset:      770
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1554775
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_770_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_14_1:  '
+      FilePath:        top.cpp
+      FileOffset:      14
+      Replacements:
+        - FilePath:        '/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp'
+          Offset:          1555571
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_14_1: '
+    Level:           Remark
+    BuildDirectory:  '/home/srijeet/edinburgh_tasks/modified__dafny_cpp'
+...

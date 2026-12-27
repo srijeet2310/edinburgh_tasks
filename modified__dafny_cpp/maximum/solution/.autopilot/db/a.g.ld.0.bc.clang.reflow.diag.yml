@@ -1,0 +1,42 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_Maximum_ir
+Args:            
+  - Callee:          '_module::Maximum(unsigned int*)'
+    DebugLoc:        { File: top.cpp, Line: 9, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_Maximum_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !HLSReportInfo
+Pass:            reflow-auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'Pipelining loop< '
+  - LoopName:        VITIS_LOOP_14_1
+  - String:          '> at '
+  - LoopLoc:         'top.cpp:14:22'
+  - String:          ' due to pipeline_loops threshold'
+...
+--- !Passed
+Pass:            reflow-auto-loop-pipeline
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: top.cpp, Line: 14, Column: 22 }
+Function:        _ZN7_module7MaximumEPj
+Args:            
+  - PragmaType:      pipeline
+  - String:          ' '
+  - PragmaOptions:   ' '
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  '_module::Maximum'
+  - String:          ' '
+  - PragmaInferReason: config_compile -pipeline_loops 64
+  - LoopName:        VITIS_LOOP_14_1
+  - String:          ' '
+  - LoopLoc:         'top.cpp:14:22'
+    DebugLoc:        { File: top.cpp, Line: 14, Column: 22 }
+  - String:          ' '
+...

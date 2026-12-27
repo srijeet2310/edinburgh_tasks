@@ -1,0 +1,115 @@
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54178:5: remark: Added loop label VITIS_LOOP_222_1:   [xilinx-label-all-loops]
+    for (uint64 i = 0; i < contents.size(); i++) {
+    ^
+    VITIS_LOOP_222_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54178:5: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54185:5: remark: Added loop label VITIS_LOOP_229_1:   [xilinx-label-all-loops]
+    while (start < end) {
+    ^
+    VITIS_LOOP_229_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54185:5: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54289:7: remark: Added loop label VITIS_LOOP_333_1:   [xilinx-label-all-loops]
+      for (T const& t : il) {
+      ^
+      VITIS_LOOP_333_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54289:7: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54342:9: remark: Added loop label VITIS_LOOP_386_1:   [xilinx-label-all-loops]
+        for (uint64 i = 0; i < size(); i++) {
+        ^
+        VITIS_LOOP_386_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54342:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54375:7: remark: Added loop label VITIS_LOOP_419_1:   [xilinx-label-all-loops]
+      for (size_t i = 0; i < size(); i++) {
+      ^
+      VITIS_LOOP_419_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54375:7: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54401:3: remark: Added loop label VITIS_LOOP_445_1:   [xilinx-label-all-loops]
+  for (size_t i = 0; i < s.size(); i++) {
+  ^
+  VITIS_LOOP_445_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54401:3: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54429:5: remark: Added loop label VITIS_LOOP_473_1:   [xilinx-label-all-loops]
+    for (size_t i = 0; i < val.size(); i++) {
+    ^
+    VITIS_LOOP_473_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54429:5: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54439:9: remark: Added loop label VITIS_LOOP_483_1:   [xilinx-label-all-loops]
+        for (size_t i = 0; i < s.size(); i++) {
+        ^
+        VITIS_LOOP_483_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54439:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54450:9: remark: Added loop label VITIS_LOOP_494_1:   [xilinx-label-all-loops]
+        for (size_t i = 0; i < s.size(); i++) {
+        ^
+        VITIS_LOOP_494_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54450:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54488:9: remark: Added loop label VITIS_LOOP_532_1:   [xilinx-label-all-loops]
+        for (const auto& elt:set) {
+        ^
+        VITIS_LOOP_532_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54488:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54513:9: remark: Added loop label VITIS_LOOP_566_1:   [xilinx-label-all-loops]
+        for (auto const& elt:set) {
+        ^
+        VITIS_LOOP_566_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54513:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54523:9: remark: Added loop label VITIS_LOOP_576_1:   [xilinx-label-all-loops]
+        for (auto const& elt:set) {
+        ^
+        VITIS_LOOP_576_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54523:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54561:5: remark: Added loop label VITIS_LOOP_614_1:   [xilinx-label-all-loops]
+    for (auto const& c:val.set) {
+    ^
+    VITIS_LOOP_614_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54561:5: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54571:9: remark: Added loop label VITIS_LOOP_624_1:   [xilinx-label-all-loops]
+        for (auto const& elt:s.set) {
+        ^
+        VITIS_LOOP_624_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54571:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54627:9: remark: Added loop label VITIS_LOOP_680_1:   [xilinx-label-all-loops]
+        for (const auto& kv : map) {
+        ^
+        VITIS_LOOP_680_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54627:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54638:9: remark: Added loop label VITIS_LOOP_691_1:   [xilinx-label-all-loops]
+        for (const auto& kv : map) {
+        ^
+        VITIS_LOOP_691_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54638:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54652:9: remark: Added loop label VITIS_LOOP_705_1:   [xilinx-label-all-loops]
+        for (const auto& kv : map) {
+        ^
+        VITIS_LOOP_705_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54652:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54660:9: remark: Added loop label VITIS_LOOP_713_1:   [xilinx-label-all-loops]
+        for (const auto& kv : map) {
+        ^
+        VITIS_LOOP_713_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54660:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54670:9: remark: Added loop label VITIS_LOOP_723_1:   [xilinx-label-all-loops]
+        for (const auto& kv : map) {
+        ^
+        VITIS_LOOP_723_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54670:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54697:5: remark: Added loop label VITIS_LOOP_750_1:   [xilinx-label-all-loops]
+    for (auto const& kv:val.map) {
+    ^
+    VITIS_LOOP_750_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54697:5: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54707:9: remark: Added loop label VITIS_LOOP_760_1:   [xilinx-label-all-loops]
+        for (auto const& kv:s.map) {
+        ^
+        VITIS_LOOP_760_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54707:9: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54717:3: remark: Added loop label VITIS_LOOP_770_1:   [xilinx-label-all-loops]
+  for(int i = 0; i < argc; i++) {
+  ^
+  VITIS_LOOP_770_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54717:3: note: FIX-IT applied suggested code changes
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54757:5: remark: Added loop label VITIS_LOOP_14_1:   [xilinx-label-all-loops]
+    while ((_0_idx) < ((uint32)(N))) {
+    ^
+    VITIS_LOOP_14_1: 
+/home/srijeet/edinburgh_tasks/modified__dafny_cpp/maximum/solution/.autopilot/db/top.pp.0.cpp:54757:5: note: FIX-IT applied suggested code changes

@@ -1,0 +1,8 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="/home/srijeet/edinburgh_tasks/modified__dafny_cpp/run_hls.tcl:7:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Maximum" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=Maximum" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="top.cpp:14:22" msg_body="pipeline   1 _module::Maximum config_compile -pipeline_loops 64VITIS_LOOP_14_1 top.cpp:14:22">
+        <args LoopLoc="top.cpp:14:22" LoopLoc-DebugLoc="File top.cpp Line 14 Column 22" LoopName="VITIS_LOOP_14_1" PragmaFunction="_module::Maximum" PragmaInferReason="config_compile -pipeline_loops 64" PragmaIsAuto="1" PragmaType="pipeline"/>
+    </msg>
+</xilinx:hls_fe_msgs>

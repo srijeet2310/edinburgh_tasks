@@ -1,0 +1,24 @@
+[
+  {
+    "csim": false,
+    "functionLabel": "",
+    "functionName": "Maximum",
+    "id": 0,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "Maximum"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "/home/srijeet/edinburgh_tasks/modified__dafny_cpp/run_hls.tcl",
+    "sourceLine": 7,
+    "success": true
+  }
+]
