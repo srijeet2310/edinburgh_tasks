@@ -8,3 +8,8 @@
 - `dafny_code/` : Dafny source code provided in the task
 - `original_dafny_cpp/` : Cpp code generated from the above Dafny code
 - `modified_dafny_cpp/` : Modified cpp code so that it can be compiled using Vitis HLS
+
+## Commands:
+- in `modified_dafny_cpp/`
+    - g++ top.cpp : To compile top.cpp using g++
+    - vitis-run --mode hls --tcl run_hls.tcl : To run Vitis HLS to generate Verlog files using run_hls.tcl file
