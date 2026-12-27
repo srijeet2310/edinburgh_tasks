@@ -36,10 +36,10 @@ static std::shared_ptr<_module::__default > call() {
 return std::shared_ptr<_module::__default >();}
 };
 int main(int argc, char *argv[]) {
-  try {
+  // try {
     _module::__default::Main(dafny_get_args(argc, argv));
-  }
-  catch (DafnyHaltException & e) {
-    std::cout << "Program halted: " << e.what() << std::endl;
-  }
+  // }
+  // catch (DafnyHaltException & e) {
+  //   std::cout << "Program halted: " << e.what() << std::endl;
+  // }
 }
