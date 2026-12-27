@@ -4,15 +4,16 @@ using namespace std::literals;
 #include "top.h"
 namespace _module  {
 
-  uint32 __default::Maximum(DafnySequence<uint32> values)
+  const uint32 N = 4;
+  uint32 __default::Maximum(uint32 values[N])
   {
     uint32 max = 0;
-    max = (values).select(0);
+    max = values[0];
     uint32 _0_idx;
     _0_idx = (uint32)0;
-    while ((_0_idx) < ((uint32)((values).size()))) {
-      if ((max) < ((values).select(_0_idx))) {
-        max = (values).select(_0_idx);
+    while ((_0_idx) < ((uint32)(N))) {
+      if ((max) < (values[_0_idx])) {
+        max = values[_0_idx];
       }
       _0_idx = (_0_idx) + ((uint32)1);
     }
@@ -22,7 +23,8 @@ namespace _module  {
   {
     uint32 _0_x;
     uint32 _out0;
-    _out0 = _module::__default::Maximum(DafnySequence<uint32>::Create({(uint32)1,(uint32)2,(uint32)3,(uint32)4}));
+    uint32 values[] = {1, 2, 3, 4};
+    _out0 = _module::__default::Maximum(values);
     _0_x = _out0;
     dafny_print(_0_x);
     dafny_print(DafnySequenceFromString("\n"s));
