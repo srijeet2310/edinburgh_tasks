@@ -10,6 +10,8 @@
 - `modified_dafny_cpp/` : Modified cpp code so that it can be compiled using Vitis HLS
 
 ## Commands:
+- in `dafny_code/`
+    - dafny verify top_int.dfy : to verify the dafny code
 - in `modified_dafny_cpp/`
     - g++ top.cpp : To compile top.cpp using g++
     - vitis-run --mode hls --tcl run_hls.tcl : To run Vitis HLS to generate Verlog files using run_hls.tcl file
